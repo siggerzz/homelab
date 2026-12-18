@@ -14,7 +14,7 @@ spec:
     # build lands as a value change → rollout. The runner applies migrations on start.
     image:
       repository: ghcr.io/scoutui/scout-web-app
-      tag: main@sha256:58c2eaa83990655c4d032d798804a84c9dc6f697c864eb6da213d9d1a34920c9
+      tag: main@sha256:27bcf5b515383903e6c9c679c7a2c2472276318f4bb6f53e368b90408fcb15a5
       pullPolicy: Always
 
     resources:
